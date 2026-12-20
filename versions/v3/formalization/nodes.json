@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:freewan-hayajneh-2024-conjecture-2:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Quantum/Matrix/FreewanHayajnehConjectureRefutation.lean"
+      },
+      "lineage": "collected:freewan-hayajneh-2024-conjecture-2:s1",
+      "macros": {
+        "\\diag": "\\operatorname{diag}",
+        "\\doi": "\\href{https://doi.org/#1}{\\nolinkurl{#1}}",
+        "\\gm": "\\mathbin{\\sharp}",
+        "\\op": "\\mathrm{op}",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "freewan-hayajneh-2024-conjecture-2",
+      "scope": "in_scope",
+      "statement": "Let $sr=1$. If $s=1$ or $t\\in\\{0,1\\}$, \\eqref{claim} holds universally.\nFor each $s\\ne1$ and $m,n\\ge2$ there are real positive definite inputs\narbitrarily close to $I_n$ such that\n\\[\n \\|L\\|_{(k)}>\\|R\\|_{(k)}\n \\quad(1\\le k<n,\\ 0<t<1,\\ p>0)\n\\]\nsimultaneously. The same inputs have $A=B=R=mI_n$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp exponents in Freewan and Hayajneh's norm conjectures for geometric means",
+      "toolchain": null,
+      "version": 3,
+      "work": "freewan-hayajneh-2024-conjecture-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:freewan-hayajneh-2024-conjecture-2:3:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Quantum/Matrix/FreewanHayajnehConjectureRefutation.lean"
+      },
+      "lineage": "collected:freewan-hayajneh-2024-conjecture-2:s2",
+      "macros": {
+        "\\diag": "\\operatorname{diag}",
+        "\\doi": "\\href{https://doi.org/#1}{\\nolinkurl{#1}}",
+        "\\gm": "\\mathbin{\\sharp}",
+        "\\op": "\\mathrm{op}",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "freewan-hayajneh-2024-conjecture-2",
+      "scope": "in_scope",
+      "statement": "For $sr\\ge1$, all $t\\in[0,1]$ and $p>0$, we have $\\tr L\\le\\tr R$, strictly if $m>1$ and $sr>1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp exponents in Freewan and Hayajneh's norm conjectures for geometric means",
+      "toolchain": null,
+      "version": 3,
+      "work": "freewan-hayajneh-2024-conjecture-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:freewan-hayajneh-2024-conjecture-2:3:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Quantum/Matrix/FreewanHayajnehConjectureRefutation.lean"
+      },
+      "lineage": "collected:freewan-hayajneh-2024-conjecture-2:s3",
+      "macros": {
+        "\\diag": "\\operatorname{diag}",
+        "\\doi": "\\href{https://doi.org/#1}{\\nolinkurl{#1}}",
+        "\\gm": "\\mathbin{\\sharp}",
+        "\\op": "\\mathrm{op}",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "freewan-hayajneh-2024-conjecture-2",
+      "scope": "in_scope",
+      "statement": "Put $E=\\diag(0,1)$, $F=\\left(\\begin{smallmatrix}0&1\\\\1&0\\end{smallmatrix}\\right)$,\n$T=I+xF$, $H=E+a x F$ and $u=(s^2-1)/6$. For fixed real $a$, as $x\\to0$,\n\\begin{equation}\n (G_T(H))_{11}=\\bigl(u^2-(a+u)^2\\bigr)x^2+O(x^3).\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp exponents in Freewan and Hayajneh's norm conjectures for geometric means",
+      "toolchain": null,
+      "version": 3,
+      "work": "freewan-hayajneh-2024-conjecture-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:freewan-hayajneh-2024-conjecture-2:3:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Quantum/Matrix/FreewanHayajnehConjectureRefutation.lean"
+      },
+      "lineage": "collected:freewan-hayajneh-2024-conjecture-2:s4",
+      "macros": {
+        "\\diag": "\\operatorname{diag}",
+        "\\doi": "\\href{https://doi.org/#1}{\\nolinkurl{#1}}",
+        "\\gm": "\\mathbin{\\sharp}",
+        "\\op": "\\mathrm{op}",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "freewan-hayajneh-2024-conjecture-2",
+      "scope": "in_scope",
+      "statement": "For each compact interval $J\\subset(0,1)$ and the inputs of\nTheorem~\\ref{boundary} with $s\\ne1$, there is $\\eta>0$ such that the\nstrict inequalities persist for $1<sr<1+\\eta$, $t\\in J$ and all $p>0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp exponents in Freewan and Hayajneh's norm conjectures for geometric means",
+      "toolchain": null,
+      "version": 3,
+      "work": "freewan-hayajneh-2024-conjecture-2"
+    }
+  ]
+}

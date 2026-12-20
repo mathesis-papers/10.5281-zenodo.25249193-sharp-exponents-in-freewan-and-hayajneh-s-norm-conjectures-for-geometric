@@ -1,0 +1,435 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp exponents in Freewan and Hayajneh's norm conjectures for geometric means},
+  pdfauthor={Haobo Ma and Wenlin Zhang},
+  pdfsubject={Extensions of counterexamples of Colbrook and Kang. CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\gm}{\mathbin{\sharp}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\setlength{\emergencystretch}{1.5em}
+
+\title{Sharp exponents in Freewan and Hayajneh's\\
+norm conjectures for geometric means\\[4pt]
+\large Extending the counterexamples of Colbrook and Kang}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{15 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For Freewan and Hayajneh's Conjectures 2 and 3 \cite[\S1, pp.~194--195]{FH},
+a second variation near the identity extends the counterexamples of Colbrook
+(11 September 2026, \cite[Theorem~1.1]{C}) and Kang
+(23 October 2026, \cite[Theorem~2.2]{K}) to every interior weight and
+every positive $s\ne1$ on $sr=1$.
+For each such $s$, two pairs of order two arbitrarily close to the identity
+violate the operator norm bound simultaneously for $0<t<1$ and $p>0$.
+In the trace norm the bound holds throughout $sr\ge1$.
+Lieb's joint concavity gives a trace proof across the full exponent range.
+\end{abstract}
+
+\section{Which powers preserve the bound?}
+
+Freewan and Hayajneh conjectured a norm bound for a sum of weighted
+geometric means of powers in terms of the two input sums.
+When the outer power undoes the inner one, the bound holds for every
+unitarily invariant norm at an interior weight exactly when the inner
+power is one. The distinction between the largest eigenvalue and the
+trace is essential here.
+
+Let $\mathcal P_n$ denote the complex Hermitian positive definite matrices
+of order $n$. Use spectral powers and put
+\[
+ X\gm_t Y=X^{1/2}(X^{-1/2}YX^{-1/2})^t X^{1/2},
+ \qquad X\gm Y=X\gm_{1/2}Y
+ \quad (X,Y\in\mathcal P_n,\ 0\le t\le1).
+\]
+For integers $m,n\ge1$ take $A_i,B_i\in\mathcal P_n$ for $1\le i\le m$,
+with $A=\sum_i A_i$ and $B=\sum_i B_i$. For $s,r,p>0$ write $q=sr$.
+A norm $N$ is unitarily invariant if $N(UXV)=N(X)$ for unitary $U,V$.
+Conjecture~3 \cite[p.~195]{FH} asserts that, for $q\ge1$ and every such $N$,
+\begin{equation}\label{claim}
+ N(L)\le N(R),\qquad
+ L=\sum_{i=1}^m(A_i^s\gm_t B_i^s)^r,\qquad
+ R=\bigl(A^{(1-t)qp/2} B^{tqp} A^{(1-t)qp/2}\bigr)^{1/p}.
+\end{equation}
+Conjecture~2 \cite[p.~194]{FH} is precisely $s=2$, with $2r\ge1$ and
+exponents $(1-t)pr,2tpr,(1-t)pr$ on the right. Write $\|\cdot\|_{(k)}$
+for the Ky Fan $k$-norm, the sum of the $k$ largest singular values, so $k=1,n$ give the
+operator norm $\|\cdot\|_{\op}$ and the trace norm.
+
+\begin{theorem}\label{boundary}
+Let $sr=1$. If $s=1$ or $t\in\{0,1\}$, \eqref{claim} holds universally.
+For each $s\ne1$ and $m,n\ge2$ there are real positive definite inputs
+arbitrarily close to $I_n$ such that
+\[
+ \|L\|_{(k)}>\|R\|_{(k)}
+ \quad(1\le k<n,\ 0<t<1,\ p>0)
+\]
+simultaneously. The same inputs have $A=B=R=mI_n$.
+\end{theorem}
+
+\begin{theorem}\label{trace}
+For $sr\ge1$, all $t\in[0,1]$ and $p>0$, we have $\tr L\le\tr R$, strictly if $m>1$ and $sr>1$.
+\end{theorem}
+
+Colbrook \cite{C} gave $s=1/2$ with $A=B=I_2$, also in
+\cite[\S16]{CS}. Kang \cite{K} treated $s=2$ and $1/2$. Both used
+$t=1/2$. Kang's revision \cite{K2} uses sign conjugation and asks
+whether his trace bound for $s\ge1$ extends below one.
+Hiai \cite[Theorem~4.16]{Hi25} already characterizes the corresponding
+single-pair Loewner comparison: it holds universally with an arithmetic
+mean on the right exactly when $s=1$. Our construction additionally
+requires fixed scalar sums and permits all four inputs arbitrarily close
+to the identity.
+We vary two complementary pairs around unequal scalar matrices. Their
+sums stay fixed, and one diagonal entry of $L$ is strictly concave in $t$.
+
+\section{A diagonal entry above its chord}
+
+The endpoints in Theorem~\ref{boundary} give $L=R=A$ or $B$.
+For $s=1$ apply Dinh \cite[Theorem~2.2, (2.3)]{D} with his $r=1$
+and power parameter $p$ in place of his $s$. His middle matrix is
+$(X^*X)^{1/p}$ for $X=A^{(1-t)p/2}B^{tp/2}$, unitarily similar to
+$R=(XX^*)^{1/p}$ by singular value decomposition.
+
+Fix $s>0$ with $s\ne1$. For $P,Q\in\mathcal P_2$ near the identity
+write $Y(t)=(P^s\gm_t Q^s)^{1/s}$. We compute how its first diagonal
+entry departs from the chord between $P_{11}$ and $Q_{11}$.
+Put $f(X)=(X^s-I)/s$ and let
+$D f_X$ and $D^2 f_X$ denote its first and second derivatives.
+Near $I$ these are analytic by the binomial series, and $D f_X$ is
+invertible since $D f_I$ is the identity map. For a Hermitian direction $H$ define
+\begin{equation}\label{G}
+ D f_X[G_X(H)]=D^2 f_X[H,H]-s\,D f_X[H]X^{-s}D f_X[H].
+\end{equation}
+The matrix $Z=Y^s=P^{s/2}\exp(tK)P^{s/2}$, where
+$K=\log(P^{-s/2}Q^sP^{-s/2})$, satisfies $Z''=Z'Z^{-1}Z'$ by
+differentiation. Substitution of $Z=I+s f(Y)$ gives
+\[
+ Y''=-G_Y(Y').
+\]
+The following expansion will determine the sign after summation.
+
+\begin{lemma}\label{variation}
+Put $E=\diag(0,1)$, $F=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$,
+$T=I+xF$, $H=E+a x F$ and $u=(s^2-1)/6$. For fixed real $a$, as $x\to0$,
+\begin{equation}\label{entry}
+ (G_T(H))_{11}=\bigl(u^2-(a+u)^2\bigr)x^2+O(x^3).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Write $\alpha=(s-1)/2$, $\beta=(s-1)(s-2)/6$ and
+$\gamma=(s-1)(s-2)(s-3)/24$. Then
+$f(I+W)=W+\alpha W^2+\beta W^3+\gamma W^4+\cdots$.
+For $U=D f_T[H]$ and $V=D^2 f_T[H,H]$, the terms needed are
+\begin{align*}
+ U&=E+(a+\alpha)xF+O(x^2),\\
+ V&=2\alpha E+(2\alpha a+2\beta)xF+O(x^2),\\
+ V_{11}&=(2\alpha a^2+4\beta a+2\gamma)x^2+O(x^3).
+\end{align*}
+Indeed, take twice the coefficient of $z^2$ at $W=xF+zH$ for $V$.
+The quadratic gives $2\alpha H^2$. The cubic gives
+$2\beta x(FH^2+HFH+H^2F)$, whose bracket has $(1,1)$ entry $2ax$.
+Of the six words with two $F$'s and two $E$'s only $FE^2F$ contributes
+to the first entry of the quartic at order $x^2$.
+The convergent tail starting at degree five contributes $O(x^3)$.
+
+Set $S=V-sUT^{-s}U$. Since $T^{-s}=I-sxF+O(x^2)$ and $EFE=0$,
+\begin{align*}
+ S&=-E+\bigl(2\alpha a+2\beta-s(a+\alpha)\bigr)xF+O(x^2),\\
+ S_{11}&=\bigl(2\alpha a^2+4\beta a+2\gamma-s(a+\alpha)^2\bigr)x^2+O(x^3).
+\end{align*}
+Write $G=G_T(H)$. Comparing terms in
+\[
+ S=G+\alpha x(FG+GF)+\beta x^2(2G+FGF)+O(x^3)
+\]
+gives $G=-E+v xF+O(x^2)$, where
+$v=2\alpha a+2\beta-s(a+\alpha)+\alpha=-a-u$.
+Therefore $G_{11}=S_{11}+(-2\alpha v+\beta)x^2+O(x^3)$.
+The constant term in the coefficient of $x^2$ cancels since
+$2\gamma-s\alpha^2+2\alpha u+\beta=0$. The remaining terms
+are $-a^2-2ua$, proving \eqref{entry}.
+\end{proof}
+
+\begin{proof}[Proof of the negative part of Theorem~\ref{boundary}]
+Choose $\lambda>1$ and set
+\[
+ c_1=\frac{2\lambda}{1+\lambda},\quad c_2=\frac{2}{1+\lambda},
+ \qquad h_1=1,\quad h_2=-\lambda,\quad a=u(\lambda-1).
+\]
+Then $\sum c_i=2$ and $\sum c_i h_i=0$. Put $H=E+a x F$ and take
+\begin{equation}\label{pair}
+ P_i=I+h_i xF,\qquad Q_i=P_i+\delta h_i H,\qquad
+ A_i=c_iP_i,\qquad B_i=c_iQ_i\qquad (i=1,2).
+\end{equation}
+For sufficiently small $x,\delta$ these matrices are positive definite by
+continuity at $P_i=Q_i=I$. Both sums equal $2I$, so $R=2I$.
+By homogeneity $L=\sum_i c_iY_i$, with $Y_i=(P_i^s\gm_t Q_i^s)^{1/s}$.
+
+For fixed small $x$, $Y_i=P_i+t\delta h_iH+O(\delta^2)$.
+Indeed the derivative of $X\gm_t(X+Z)$ at $Z=0$ is $Z\mapsto tZ$
+by expanding the inner power at $I$. The derivatives of the initial
+and final powers cancel by the chain rule.
+Analyticity near $\delta=0$ on the compact interval $0\le t\le1$
+makes the remainder uniform, also after differentiation in $t$.
+Using \eqref{G} and quadratic homogeneity in $H$, we obtain
+\[
+ -\delta^{-2}L_{11}''(t)=
+ \sum_i c_i h_i^2(G_{P_i}(H))_{11}+O(\delta).
+\]
+In \eqref{entry} replace $x$ by $h_i x$ and $a$ by $a/h_i$. Thus
+\begin{align*}
+ \sum_i c_i h_i^2(G_{P_i}(H))_{11}
+ &=x^2\sum_i c_i h_i^2(-a^2-2uah_i)+O(x^3)\\
+ &=2\lambda u^2(\lambda-1)^2x^2+O(x^3),
+\end{align*}
+since $\sum c_i h_i^2=2\lambda$ and $\sum c_i h_i^3=2\lambda(1-\lambda)$.
+Here $u\ne0$. Choose $\lambda$ close to one, then $x>0$ small enough
+for this sum to be positive, then $\delta>0$ small enough to keep
+$L_{11}''<0$ on $[0,1]$. This order permits any prescribed distance
+from $I$ for all four inputs. The endpoint values are both $2$, so
+$L_{11}>2$ at every interior weight. The largest eigenvalue is at
+least this entry.
+
+Add $m-2$ identity pairs in order two. They add $(m-2)I_2$ to $L$.
+For $n>2$ append $I_{n-2}$ to each input by direct sum.
+This gives $R=mI_n$ and $L$ has one eigenvalue above $m$ and at
+least $n-2$ others equal to $m$. The sum of the largest $k$ therefore
+exceeds $km$ for $k<n$.
+\end{proof}
+
+\begin{corollary}\label{near}
+For each compact interval $J\subset(0,1)$ and the inputs of
+Theorem~\ref{boundary} with $s\ne1$, there is $\eta>0$ such that the
+strict inequalities persist for $1<sr<1+\eta$, $t\in J$ and all $p>0$.
+\end{corollary}
+\begin{proof}
+Here $R=m^{sr}I_n$. The finitely many norm differences are continuous
+in $(t,r)$ and independent of $p$. At $r=1/s$ their common minimum
+on the given interval is positive, so uniform continuity on a compact
+rectangle gives the assertion. Compare \cite[Remark~2.3]{K2}.
+\end{proof}
+
+\section{Why the trace bound survives}
+
+At $q=1$ and $0<s\le1$, Hiai's joint concavity theorem
+\cite[Lemma~2.3]{Hi13} already yields the trace comparison by homogeneity
+and the single-pair log-majorization. The following proof uses Lieb's
+concavity and treats all $q\ge1$ together.
+
+\begin{proof}[Proof of Theorem~\ref{trace}]
+Write $H_i=(1-t)\log A_i+t\log B_i$ and $H=(1-t)\log A+t\log B$.
+We prove
+\begin{equation}\label{chain}
+ \tr L\ \le\ \sum_i\tr e^{qH_i}\ \le\ \tr e^{qH}\ \le\ \tr R.
+\end{equation}
+The first step uses the Ando--Hiai comparison in its log-Euclidean
+form \cite[Theorem~5.1, (5.7)]{H}. For two inputs, weights $(1-t,t)$
+and power $s$, the logarithms of the eigenvalues of
+$(A_i^s\gm_t B_i^s)^{1/s}$ are majorized by the eigenvalues of $H_i$.
+Applying the convex function $z\mapsto e^{qz}$ and summing proves the
+first step. At $t=0,1$ this step is equality.
+
+For the middle step, fix a Hermitian $K$. We claim that
+\begin{equation}\label{additive}
+ \sum_i\tr e^{K+H_i}\le\tr e^{K+H}.
+\end{equation}
+This is the homogeneous case of Lieb's joint concavity theorem
+\cite[Corollary~3.3 and Remark~3.4]{Ha}, with weights $1-t,t$.
+To see the connection with entropy, set $D(X,Y)=\tr(X\log X-X\log Y-X+Y)$ for positive definite
+$X,Y$. By joint convexity of $D$ and the variational formula for
+the exponential \cite[Fact~4 and Lemma~6]{T},
+\[
+ \tr e^{K+(1-t)\log U+t\log V}
+ =\max_{X>0}\big\{\tr(XK)+(1-t)(\tr U-D(X,U))
+                       +t(\tr V-D(X,V))\big\}.
+\]
+The maximum is attained at the exponential on the left.
+The expression in braces is jointly concave in $X,U,V$, so mixing
+maximizers proves concavity in $U,V$. Scaling both arguments by the
+same positive scalar scales the trace by that scalar. Applying concavity
+to the average of the pairs and using this homogeneity proves \eqref{additive}.
+
+Since $A_i\le A$ and $B_i\le B$, we have $H_i\le H$ in positive
+semidefinite order. Indeed $\log X=\int_0^\infty
+((1+v)^{-1}I-(X+vI)^{-1})\,dv$ by spectral calculus, and inversion
+reverses order by congruence. Thus $qH_i\le H_i+(q-1)H$ since $q\ge1$.
+Ordered eigenvalues increase under this order by the min--max principle,
+so the trace exponential increases. Apply \eqref{additive} with
+$K=(q-1)H$ to get the middle step. If $m>1$, the resolvent differences are positive definite,
+so $H_i<H$. For $q>1$ the middle inequality is then strict. At $q=1$,
+choosing $A_i=B_i$ for all $i$ gives equality.
+
+Finally, by Araki's comparison \cite[(2.2)]{H}, $\tr R$ is nondecreasing
+in $p>0$ with inputs $A^{(1-t)q},B^{tq}$. The product inside the
+$1/p$ power is $I+pqH+O(p^2)$ as $p\downarrow0$. Its logarithm divided
+by $p$ tends to $qH$, giving the last step by continuity.
+\end{proof}
+
+In particular, the trace question for $s<1$ in \cite[p.~5]{K2} has an
+affirmative answer. The cutoff $q=1$ is sharp even for scalars.
+For $m>1$ identical unit pairs give $L=m$ and $R=m^q$, so $q<1$ fails.
+
+\section{A rational counterexample to Conjecture 2}
+
+Take $s=2$, $t=r=1/2$ and the pairs $(P,Q)$ and $(JPJ,JQJ)$ with
+$J=\diag(1,-1)$ and
+\[
+ P=\begin{pmatrix}1&3/20\\3/20&9/4\end{pmatrix},\qquad
+ Q=\begin{pmatrix}1&1/5\\1/5&4/9\end{pmatrix}.
+\]
+Both determinants are positive, $\det P=891/400$ and $\det Q=91/225$.
+The sums $A=\diag(2,9/2)$ and $B=\diag(2,8/9)$ have product $4I_2$,
+so $R=2I_2$ for every $p>0$. Set
+$C=P^2\gm Q^2$ and $w=\sqrt{\det P\det Q}=\sqrt{9009}/100$.
+Squaring $20P$ and $45Q$ gives
+\[
+ \frac{P^2}{\det P}+\frac{Q^2}{\det Q}
+ =\frac{9W}{891\cdot819},\qquad
+ W=\begin{pmatrix}245713&75660\\75660&232713\end{pmatrix},
+ \qquad \det W=9009\cdot5711641.
+\]
+For $X,Y\in\mathcal P_2$ of determinant one,
+$X\gm Y=(X+Y)/\sqrt{\det(X+Y)}$. Indeed, $T=X^{-1/2}YX^{-1/2}$
+satisfies $(I+T)^2=(2+\tr T)T$ and $\det(I+T)=2+\tr T$
+by Cayley--Hamilton. Take the positive square root and apply congruence
+by $X^{1/2}$. Applying this identity to the two normalized squares
+and restoring the scalar factors gives $C=w W/\sqrt{\det W}=W/(100\sqrt{5711641})$
+and $\det C=w^2$. Cayley--Hamilton gives
+$(C+wI)^2=(\tr C+2w)C$. Thus $M=C^{1/2}=(C+wI)/\sqrt{\tr C+2w}$ by positivity and
+$L=M+JMJ=2\diag(M_{11},M_{22})$ by unitary covariance. In particular,
+\[
+ M_{11}=(C^{1/2})_{11}
+      =\frac{C_{11}+w}{\sqrt{\tr C+2w}}.
+\]
+The exact bounds $2389.75<\sqrt{5711641}<2390$ and $0.949<w<0.950$
+follow by squaring. They give
+$1.028<C_{11}<1.029$ and $0.973<C_{22}<0.974$.
+The numerator exceeds $1.977$, and the denominator is less than
+$\sqrt{3.903}<1.976$. Hence $M_{11}>1977/1976$ and
+$\|L\|_{\op}\ge2M_{11}>2=\|R\|_{\op}$.
+
+
+\paragraph{Scope of the counterexamples.}
+Kang's original Theorem~2.2(I) \cite{K} already refutes Conjecture~2.
+Theorem~\ref{boundary} gives the failure for $s=2$ at every interior
+weight, and for each $s\ne1$ in Conjecture~3. Both sizes are minimal
+by \cite[Remark~2.4]{K2}, which covers a single pair and jointly
+commuting inputs. At $t=1/2$, $r\ge1$, $rp\ge1$, the positive results
+for $s=2$ \cite[Theorem~2]{FH} and $s\ge2$ \cite[Theorem~3.6]{FH2}
+remain applicable. The former gives Conjecture~1 of \cite{FH} at
+$r=p=1$. For $1<s<2$, \cite[Conjecture~3.7]{FH2} has the same
+restrictions on $t,r,p$. Theorem~\ref{trace} covers its trace case.
+Our examples for $s>1$ use $r<1$ and leave its general norm case undecided.
+
+\paragraph{Weak-majorization concavity.}
+Hiai \cite[\S6(8), p.~35]{Hi26} asks about joint concavity and convexity
+under weaker matrix orderings. For $0<t<1$ the map
+$(U,V)\mapsto(U^s\gm_t V^s)^{1/s}$ is jointly concave in weak
+majorization exactly when $s=1$, in every order $n\ge2$.
+Indeed, weak-majorization concavity would bound each Ky Fan norm of
+the average of the two outputs by that of the output at the averaged
+inputs. In Theorem~\ref{boundary} the averaged inputs are both $I_n$,
+whereas the average output has operator norm greater than one.
+At $s=1$ the usual joint operator concavity applies.
+Joint convexity fails for every $s>0$, already on scalar pairs
+$(1,2)$ and $(2,1)$: their averaged output is
+$(2^t+2^{1-t})/2<3/2$, the output at their averaged inputs.
+The strict inequality follows from strict convexity in $t$ between
+the equal endpoint values. Scalar multiples of $I_n$ give the same
+obstruction in every dimension.
+
+\paragraph{Formal statement.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Quantum/Matrix/FreewanHayajnehConjectureRefutation.lean}{Lean source for the rational example}
+defines \texttt{conjecture} as the universal $s=2$ assertion in
+\eqref{claim}. The theorem \texttt{result} proves its negation
+using the rational pairs, $t=r=1/2$, $p=2$ and the operator norm.
+The stronger entry bound, the all-$p$ conclusion and the two general
+theorems have written proofs. The accompanying integer calculation
+checks the bounds for the rational pair.
+
+\begin{thebibliography}{13}
+\raggedright
+\bibitem{C}
+M.~J. Colbrook, \href{https://raw.githubusercontent.com/ajt60gaibb/OpenProblemsInNLA/cca7173f77342df755800fa50836d55f30ba4b0a/matrix-inequalities-and-norms/MI-21/solution.pdf}{\emph{MI-21: Resolution}},
+11 September 2026, pp.~1--2.
+\bibitem{CS}
+M.~J. Colbrook and G. Stepaniants,
+\emph{Numerical linear algebra, explained: Twenty problem resolutions},
+\href{https://arxiv.org/abs/2611.40370v1}{arXiv:2611.40370v1} (2026), \S16.
+\bibitem{D}
+T.~H. Dinh, \emph{An inequality for $t$-geometric means},
+Math. Inequal. Appl. \textbf{19} (2016), 765--768.
+\doi{10.7153/mia-19-56}.
+\bibitem{FH}
+S. Freewan and M. Hayajneh,
+\emph{On a conjecture related to the geometric mean and norm inequalities},
+Math. Inequal. Appl. \textbf{27} (2024), 193--200.
+\doi{10.7153/mia-2024-27-15}.
+\bibitem{FH2}
+S. Freewan and M. Hayajneh,
+\emph{Norm inequalities involving geometric means},
+\href{https://arxiv.org/abs/2401.00337v1}{arXiv:2401.00337v1} (2023).
+\bibitem{Ha}
+F. Hansen, \emph{Multivariate extensions of the Golden-Thompson inequality},
+\href{https://arxiv.org/abs/1406.5686v2}{arXiv:1406.5686v2} (2014).
+\doi{10.15352/afa/06-4-301}.
+\bibitem{H}
+F. Hiai, \emph{Log-majorization and matrix norm inequalities with application
+to quantum information},
+\href{https://arxiv.org/abs/2402.16067v3}{arXiv:2402.16067v3} (2024).
+\doi{10.1007/s44146-024-00142-w}.
+\bibitem{Hi13}
+F. Hiai, \emph{Concavity of certain matrix trace and norm functions},
+Linear Algebra Appl. \textbf{439} (2013), 1568--1589.
+\href{https://arxiv.org/abs/1210.7524v2}{arXiv:1210.7524v2}.
+\doi{10.1016/j.laa.2013.04.020}.
+\bibitem{Hi25}
+F. Hiai, \emph{Various inequalities between quasi-arithmetic mean and
+quasi-geometric type means for matrices},
+\href{https://arxiv.org/abs/2508.20309v2}{arXiv:2508.20309v2} (2025),
+\S4.4, Theorem~4.16.
+\doi{10.1016/j.laa.2025.12.006}.
+\bibitem{Hi26}
+F. Hiai, \emph{Log-majorizations between quasi-geometric type means for
+matrices}, Linear Algebra Appl. \textbf{735} (2026), 123--174.
+\href{https://arxiv.org/abs/2510.04691v3}{arXiv:2510.04691v3},
+\S6(8), p.~35. \doi{10.1016/j.laa.2026.01.003}.
+\bibitem{K}
+S. Kang, \emph{Counterexamples to a conjecture on norms of sums of weighted
+geometric means}, 23 October 2026. \doi{10.5281/zenodo.23591154}.
+\bibitem{K2}
+S. Kang, \emph{Counterexamples to a conjecture on norms of sums of weighted
+geometric means}, revised 4 December 2026. \doi{10.5281/zenodo.24810640}.
+\bibitem{T}
+J.~A. Tropp, \emph{From joint convexity of quantum relative entropy to a
+concavity theorem of Lieb},
+\href{https://arxiv.org/abs/1101.1070v1}{arXiv:1101.1070v1} (2011).
+\doi{10.1090/S0002-9939-2011-11141-9}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative
+Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
